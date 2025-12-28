@@ -1,0 +1,55 @@
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 32px 40px;
+}
+
+/* Card */
+.card {
+  background: #f2f7f1;
+  border-radius: 16px;
+  padding: 24px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.08);
+}
+
+/* Icon wrapper */
+.icon {
+  width: 44px;
+  height: 44px;
+  color: #2f7d22;
+  margin-bottom: 14px;
+}
+
+.icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Text */
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Hover color change */
+.card:hover .icon {
+  color: #1a5d1a;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .features {
+    grid-template-columns: 1fr 1fr;
+  }
+}
